@@ -1,4 +1,4 @@
-FROM python:3.14 AS builder
+FROM python:3.15 AS builder
 WORKDIR /app
 COPY pyproject.toml .
 
